@@ -4,7 +4,7 @@ We are a group of five students from a technical high school course. 4Before
 was our team name for a school project: **Bratz**, a point-of-sale system for
 small markets.
 
-**See it working:** https://4before-ifc.github.io/
+**Project page:** https://4before-ifc.github.io/
 
 ## Bratz
 
